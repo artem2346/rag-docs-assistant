@@ -1,0 +1,7 @@
+CloudNest API overview
+
+The CloudNest API lets you manage files, folders and share links programmatically.
+Base URL: https://api.cloudnest.example/v2
+All requests and responses use JSON with UTF-8 encoding.
+The API is available on the Pro, Business and Enterprise plans. It is disabled on the Free plan.
+Official SDKs exist for Python, JavaScript and Go.

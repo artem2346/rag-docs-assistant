@@ -1,0 +1,106 @@
+[
+  {
+    "query": "I forgot my password, what do I do",
+    "expected": "password_reset.txt"
+  },
+  {
+    "query": "how do I set a new password if I know the old one",
+    "expected": "password_change.txt"
+  },
+  {
+    "query": "lost my phone with the login codes",
+    "expected": "two_factor_recovery.txt"
+  },
+  {
+    "query": "how to turn on login verification with an app",
+    "expected": "two_factor_auth.txt"
+  },
+  {
+    "query": "it won't let me into my account for like half an hour now",
+    "expected": "login_problems.txt"
+  },
+  {
+    "query": "someone logged into my account from another country",
+    "expected": "security_guide.txt"
+  },
+  {
+    "query": "how much does the plan for teams cost",
+    "expected": "subscription_plans.txt"
+  },
+  {
+    "query": "I want to stop paying every month",
+    "expected": "subscription_cancel.txt"
+  },
+  {
+    "query": "can I get my money back for the subscription",
+    "expected": "refund_policy.txt"
+  },
+  {
+    "query": "my card got declined, what happens to my files",
+    "expected": "payment_failed.txt"
+  },
+  {
+    "query": "I need an invoice with VAT for my company",
+    "expected": "invoices_and_taxes.txt"
+  },
+  {
+    "query": "how do I move from Pro to Business",
+    "expected": "plan_change.txt"
+  },
+  {
+    "query": "getting 429 from the API",
+    "expected": "api_rate_limits.txt"
+  },
+  {
+    "query": "API returns 401",
+    "expected": "api_errors.txt"
+  },
+  {
+    "query": "where do I get a key for the API",
+    "expected": "api_authentication.txt"
+  },
+  {
+    "query": "how can my server find out that a file was deleted",
+    "expected": "webhooks.txt"
+  },
+  {
+    "query": "what's the biggest file I can put there",
+    "expected": "file_limits.txt"
+  },
+  {
+    "query": "running out of space",
+    "expected": "storage_quota.txt"
+  },
+  {
+    "query": "accidentally deleted a document yesterday",
+    "expected": "file_recovery.txt"
+  },
+  {
+    "query": "how to send a file link with a password",
+    "expected": "file_sharing.txt"
+  },
+  {
+    "query": "a file called conflicted copy showed up",
+    "expected": "sync_client.txt"
+  },
+  {
+    "query": "error E310",
+    "expected": "errors_guide.txt"
+  },
+  {
+    "query": "how do I add a coworker to the team",
+    "expected": "team_management.txt"
+  },
+  {
+    "query": "how long until support replies",
+    "expected": "support_tickets.txt"
+  },
+  {
+    "query": "is there a phone number for support",
+    "expected": "support_guide.txt"
+  },
+  {
+    "query": "I want to permanently remove my profile",
+    "expected": "account_deletion.txt"
+  }
+]

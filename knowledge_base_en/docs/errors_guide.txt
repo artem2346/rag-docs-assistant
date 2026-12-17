@@ -1,0 +1,7 @@
+App errors
+
+E101 — no connection to the server. Check your internet connection and try again.
+E204 — storage is full, upload is not possible.
+E310 — the file is locked by another process on your computer; close the program that is using it.
+E402 — this action is not available on your plan.
+E500 — internal error; if it keeps happening, open a support request with the error code.

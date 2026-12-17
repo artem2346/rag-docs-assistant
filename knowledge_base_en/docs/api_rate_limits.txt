@@ -1,0 +1,7 @@
+API rate limits
+
+The number of API requests is limited depending on your plan:
+Pro — 60 requests per minute, Business — 600 requests per minute, Enterprise — by agreement.
+When you exceed the limit, the API returns status 429 Too Many Requests.
+The Retry-After header tells you how many seconds to wait before retrying.
+Your remaining quota is shown in the X-RateLimit-Remaining and X-RateLimit-Reset headers.

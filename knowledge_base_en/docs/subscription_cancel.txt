@@ -1,0 +1,7 @@
+Cancelling your subscription
+
+You can cancel in Settings → Subscription → "Cancel subscription".
+After cancelling, paid features remain available until the end of the paid period.
+No further charges will be made. Money for the current period is not refunded automatically.
+When the period ends, the account moves to the Free plan and your files are kept.
+You can resubscribe at any time without setting anything up again.

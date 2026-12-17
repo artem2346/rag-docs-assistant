@@ -1,0 +1,7 @@
+Uploading files
+
+You can upload files by dragging them into the browser window or by clicking the "Upload" button.
+Whole folders can be uploaded, and their structure is preserved.
+Large files use resumable uploads: if the connection drops, the upload continues from where it stopped.
+Progress is shown in the bottom-right corner of the screen.
+In the mobile app you can enable automatic photo uploads.

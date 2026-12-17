@@ -1,0 +1,7 @@
+Invoices and taxes
+
+All invoices are available as PDFs in Settings → Billing → "Payment history".
+To show company details on invoices, add the company name, address and tax number (VAT ID).
+For EU businesses with a valid VAT ID, the reverse charge mechanism applies and no VAT is charged.
+For individuals, VAT is charged at the rate of their country of residence.
+Updated details apply only to new invoices.

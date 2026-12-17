@@ -1,0 +1,8 @@
+API error codes
+
+400 Bad Request — invalid request parameters or malformed JSON.
+401 Unauthorized — the API key is missing, invalid or revoked.
+403 Forbidden — the key is valid but lacks permission for this action or resource.
+404 Not Found — the file or folder was not found.
+413 Payload Too Large — the file exceeds the allowed upload size.
+500 Internal Server Error — an internal server error; retry the request later.

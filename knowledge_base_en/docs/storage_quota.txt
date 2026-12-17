@@ -1,0 +1,7 @@
+Storage is full
+
+When 90% of your quota is used, you will receive a warning email.
+When storage is 100% full, new files can't be uploaded and syncing stops.
+Files in the trash also take up space. Empty the trash to free some up.
+Old file versions also count toward the quota; you can delete them in the "Version history" menu.
+To get more space, upgrade to a higher plan.

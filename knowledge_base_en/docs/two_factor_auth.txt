@@ -1,0 +1,7 @@
+Enabling two-factor authentication (2FA)
+
+2FA adds a second step at login: besides your password, a one-time code is required.
+To enable it: Settings → Security → "Two-factor authentication".
+Supported apps include Google Authenticator, Authy, 1Password, and FIDO2 hardware keys.
+After enabling 2FA you will receive 10 backup codes. Store them somewhere safe: each code can be used once.
+On the Business plan, an administrator can make 2FA mandatory for all team members.

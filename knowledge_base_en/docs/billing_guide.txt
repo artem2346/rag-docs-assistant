@@ -1,0 +1,7 @@
+Billing and payment methods
+
+CloudNest accepts Visa, Mastercard and American Express cards, as well as PayPal.
+Invoice payment via bank transfer is available on the Business plan.
+Charges happen automatically on the day your subscription started, monthly or yearly.
+You can change your card in Settings → Billing → "Payment method".
+All prices are in US dollars; your bank may charge a currency conversion fee.

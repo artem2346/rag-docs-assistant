@@ -1,0 +1,7 @@
+Creating a CloudNest account
+
+To create an account, click "Sign up" on the home page and enter your email and a password.
+After signing up, you will receive an email with a confirmation link. The link is valid for 24 hours.
+Until your email is confirmed, you can view files but cannot upload new ones.
+In the "Profile" section you can change your name, avatar, interface language and time zone.
+Each email address can be linked to only one account.

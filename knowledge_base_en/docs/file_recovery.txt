@@ -1,0 +1,7 @@
+Restoring deleted files and versions
+
+Deleted files go to the trash and are kept there for 30 days.
+To restore a file, open the trash, select the file and click "Restore".
+Once the trash is emptied or 30 days have passed, the file cannot be recovered.
+Version history lets you roll a file back to an earlier state: Free — 7 days, Pro — 90 days, Business — 1 year.
+Restoring a version does not delete the current one: it simply becomes one of the versions.

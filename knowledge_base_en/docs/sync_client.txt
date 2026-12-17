@@ -1,0 +1,7 @@
+Desktop sync client
+
+The CloudNest client is available for Windows, macOS and Linux.
+After installation, a CloudNest folder appears on your computer; everything inside it is synced with the cloud.
+If the same file is changed on two devices at the same time, a copy marked "conflicted copy" is created.
+Selective sync lets you keep certain folders from downloading to your computer.
+If syncing gets stuck, try pausing and resuming it, or restart the client.

@@ -1,0 +1,7 @@
+Support requests (tickets)
+
+To create a request, open Help → "New request" and choose a category.
+Describe the problem and attach screenshots and the error code, if there is one.
+Priorities: Low, Normal, High, Critical. Critical is available only on Business and Enterprise.
+First response time: Free — up to 72 hours, Pro — up to 24 hours, Business — up to 4 hours.
+You can track the status of your request under "My requests".

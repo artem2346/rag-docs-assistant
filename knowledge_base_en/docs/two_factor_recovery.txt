@@ -1,0 +1,7 @@
+Lost access to 2FA
+
+If you lost your phone or deleted your authenticator app, log in using one of your backup codes.
+After logging in, disable 2FA and set it up again on your new device.
+If you have no backup codes, open a support request with the subject "2FA recovery".
+To verify your identity, we will ask for the last 4 digits of the card used for your subscription or the account creation date.
+Recovery without backup codes takes 3 to 5 business days.

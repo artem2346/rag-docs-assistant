@@ -1,0 +1,7 @@
+API authentication
+
+API access requires an API key. You can create one in Settings → Developers → "API keys".
+The key is sent in the request header: Authorization: Bearer <your_key>.
+The key is shown only once when it is created. If you lose it, create a new one.
+We recommend rotating keys every 90 days and deleting unused ones.
+Never publish a key in public repositories: we automatically revoke compromised keys.

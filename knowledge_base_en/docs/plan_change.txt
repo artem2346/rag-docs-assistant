@@ -1,0 +1,7 @@
+Changing your plan
+
+You can upgrade to a higher plan at any time in Settings → Subscription.
+When upgrading, you only pay the difference, prorated for the days remaining in the current period.
+Downgrading takes effect at the start of the next billing period.
+If your files take up more space than the new plan allows, you can't downgrade until you free up space.
+You can switch from monthly to annual billing without losing paid days.

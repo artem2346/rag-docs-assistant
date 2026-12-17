@@ -1,0 +1,7 @@
+Managing your team
+
+On the Business plan, an administrator can invite members by email in the "Team" section.
+Available roles: Owner, Admin, Member, Guest.
+Guests can access only the folders shared with them and do not take up a paid seat.
+When a member is removed from the team, their files are transferred to the administrator.
+Each new seat is charged pro rata for the remainder of the current period.

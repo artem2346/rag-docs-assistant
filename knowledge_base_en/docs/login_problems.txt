@@ -1,0 +1,7 @@
+Can't log in to your account
+
+After 5 failed login attempts, the account is temporarily locked for 15 minutes.
+Make sure Caps Lock is off and the correct keyboard layout is selected.
+If you signed up with Google, use the "Sign in with Google" button instead of a password.
+Logins from some VPNs and Tor networks may be blocked by our protection system.
+If you don't remember your password, use the password recovery feature.

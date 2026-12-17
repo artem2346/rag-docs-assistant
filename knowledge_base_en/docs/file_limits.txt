@@ -1,0 +1,7 @@
+File size and type limits
+
+Maximum size of a single file: Free — 250 MB, Pro — 10 GB, Business and Enterprise — 50 GB.
+File names cannot exceed 255 characters or contain the characters / \ : * ? " < > |.
+Executable files (.exe, .bat, .msi) can be stored but cannot be opened via public links.
+A single folder can contain at most 100,000 files.
+These limits apply to both the web interface and the API.

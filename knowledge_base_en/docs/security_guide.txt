@@ -1,0 +1,7 @@
+General security recommendations
+
+Settings → Security → "Active sessions" shows every device you are logged in on and its approximate location.
+You can end any session manually.
+If you see a login you didn't make, change your password immediately and enable two-factor authentication.
+CloudNest will never ask for your password in emails or messages.
+All files are encrypted in transit (TLS 1.3) and at rest (AES-256).

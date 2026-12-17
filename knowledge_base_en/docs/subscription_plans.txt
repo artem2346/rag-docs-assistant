@@ -1,0 +1,7 @@
+Pricing plans
+
+Free — no cost, 5 GB of storage, 1 user.
+Pro — $9 per month or $90 per year, 200 GB of storage, 90-day version history.
+Business — $29 per user per month, 2 TB per user, team administration, priority support.
+Enterprise — custom pricing, unlimited storage, SSO and a dedicated account manager.
+Annual billing gives a discount of roughly 17%.

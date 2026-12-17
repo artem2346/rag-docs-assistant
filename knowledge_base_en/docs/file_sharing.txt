@@ -1,0 +1,7 @@
+Sharing files
+
+To share a file, click "Share" and copy the link.
+You can set permissions for the link: view only or edit.
+On Pro and higher plans you can protect a link with a password and set an expiration date.
+You can revoke a link at any time, after which it stops working.
+The number of views and downloads for each link is shown under "My links".

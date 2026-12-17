@@ -1,0 +1,7 @@
+Deleting your account
+
+You    can delete your account in Settings → Account → "Delete account".
+Before deleting, you must cancel any active subscription, otherwise the button stays disabled.
+After the request, the account enters a 30-day pending state. During this time you can restore it simply by logging in.
+After 30 days, all files, links and API keys are permanently deleted. They cannot be recovered.
+Invoices are  retained for 5 more years to meet accounting requirements.
